@@ -6,7 +6,7 @@ on an expanding schedule against *neighbour* problems that share the skeleton.
 
 Conventions: [CONTRIBUTING.md](CONTRIBUTING.md) · Pattern templates: [templates/](templates/)
 
-**36 / 75 Blind 75 solved** · **53 neighbour problems** solved on the review ladder · **5 NeetCode problems** from the extra pattern blocks.
+**36 / 75 Blind 75 solved** · **55 neighbour problems** solved on the review ladder · **5 NeetCode problems** from the extra pattern blocks.
 
 | # | Problem | List | Solved | Skeleton | Complexity |
 |---|---|---|---|---|---|
@@ -98,9 +98,11 @@ Conventions: [CONTRIBUTING.md](CONTRIBUTING.md) · Pattern templates: [templates
 | 86 | [1004. Max Consecutive Ones III](python/1004-max-consecutive-ones-iii.py) | neighbour | 2026-10-27 | `sliding-window` | O(n) time / O(1) space - Sliding window - ALWAYS KEEP ONE POINTER MOVING AT A FIXED RATE AND DON'T MOVE BOTH CONDITIONALY. |
 | 87 | [1046. Last Stone Weight](python/1046-last-stone-weight.py) | neighbour | 2026-10-21 | `heap-topk` | O(nlog(n)) time / O(n) space - Maintain maxHeap and then pop as required |
 | 88 | [1137. N-th Tribonacci Number](python/1137-n-th-tribonacci-number.py) | neighbour | 2026-11-10 | `dp-1d-bottomup` | O(n) time / O(1) space - Looping up to n, fixed extra memory |
-| 89 | [1438. Longest Continuous Subarray With Absolute Diff Less Than Or Equal To Limit](python/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.py) | NeetCode | 2026-11-13 | `monotonic-deque` | O(n) time / O(n) space - each element popped and pushed at most once twice so 2n -> O(n) |
-| 90 | [1456. Maximum Number of Vowels In a Given Substring of Given Length](python/1456-maximum-number-of-vowels-in-a-given-substring-of-given-length.py) | neighbour | 2026-11-07 | `sliding-window` | O(n) time / O(1) space - Going through input size n and maintaining a count and using set for checks to keep time complexity constant |
-| 91 | [1493. Longest Subarray of 1's After Deleting One Element](python/1493-longest-subarray-of-1's-after-deleting-one-element.py) | neighbour | 2026-11-16 | `sliding-window` | O(n) time / O(1) space - Going through the input and maintaining a flag of whether we deleted an elent or not and shrinking to the index after we gain back that operation |
-| 92 | [1696. Jump Game VI](python/1696-jump-game-vi.py) | NeetCode | 2026-11-14 | `dp, monotonic-deque` | O(n) time / O(n + k) space - Coming up with the dp solution and then understanding that we only care about max seen in window k. |
-| 93 | [1971. Find If Path Exists In Graph](python/1971-find-if-path-exists-in-graph.py) | neighbour | 2026-10-27 | `graph-dfs-visited` | O(V + E) time / O(V + E) space - Worst case we are traversing whole graph and we store the whole graph in memory so that gives us V + E space complexity |
-| 94 | [2762. Continuous Subarrays](python/2762-continuous-subarrays.py) | neighbour | 2026-12-03 | `monotonic-deque` | O(n) time / O(n) space - We loop through input and maintain min and max at each point |
+| 89 | [1425. Constrained Subsequence Sum](python/1425-constrained-subsequence-sum.py) | neighbour | 2026-12-05 | `dp-1d-bottomup, monotonic-deque` | O(n) time / O(n) space - Looping through input, deque pushes and pops elements at most once |
+| 90 | [1438. Longest Continuous Subarray With Absolute Diff Less Than Or Equal To Limit](python/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.py) | NeetCode | 2026-11-13 | `monotonic-deque` | O(n) time / O(n) space - each element popped and pushed at most once twice so 2n -> O(n) |
+| 91 | [1456. Maximum Number of Vowels In a Given Substring of Given Length](python/1456-maximum-number-of-vowels-in-a-given-substring-of-given-length.py) | neighbour | 2026-11-07 | `sliding-window` | O(n) time / O(1) space - Going through input size n and maintaining a count and using set for checks to keep time complexity constant |
+| 92 | [1493. Longest Subarray of 1's After Deleting One Element](python/1493-longest-subarray-of-1's-after-deleting-one-element.py) | neighbour | 2026-11-16 | `sliding-window` | O(n) time / O(1) space - Going through the input and maintaining a flag of whether we deleted an elent or not and shrinking to the index after we gain back that operation |
+| 93 | [1499. Max Value of Equation](python/1499-max-value-of-equation.py) | neighbour | 2026-12-06 | `monotonic-deque` | O(n) time / O(n) space - Going through input and pushing and popping from queue at most once |
+| 94 | [1696. Jump Game VI](python/1696-jump-game-vi.py) | NeetCode | 2026-11-14 | `dp, monotonic-deque` | O(n) time / O(n + k) space - Coming up with the dp solution and then understanding that we only care about max seen in window k. |
+| 95 | [1971. Find If Path Exists In Graph](python/1971-find-if-path-exists-in-graph.py) | neighbour | 2026-10-27 | `graph-dfs-visited` | O(V + E) time / O(V + E) space - Worst case we are traversing whole graph and we store the whole graph in memory so that gives us V + E space complexity |
+| 96 | [2762. Continuous Subarrays](python/2762-continuous-subarrays.py) | neighbour | 2026-12-03 | `monotonic-deque` | O(n) time / O(n) space - We loop through input and maintain min and max at each point |
