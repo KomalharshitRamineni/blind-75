@@ -1,7 +1,7 @@
 """
 1248. Count Number of Nice Subarrays · https://leetcode.com/problems/count-number-of-nice-subarrays/
 2026-12-20 · 25m · skeleton: sliding-window
-O(n) time / O(n) space - Working through and updating our count based off of 
+O(n) time / O(n) space - Working through input maintining positions of odd numbers updating our result based distance from left pointer to first odd number to count subarrays
 """
 
 
